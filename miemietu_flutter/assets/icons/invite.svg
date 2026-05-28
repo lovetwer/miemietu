@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="30" width="72" height="60" rx="8" fill="url(#card)"/>
+  <rect x="10" y="30" width="72" height="20" rx="8" fill="#7C3AED" opacity="0.3"/>
+  <rect x="10" y="42" width="72" height="8" fill="#7C3AED" opacity="0.2"/>
+  <circle cx="32" cy="54" r="6" fill="#fff" opacity="0.9"/>
+  <path d="M22,76 C22,68 26,64 32,64 C38,64 42,68 42,76" fill="#fff" opacity="0.9"/>
+  <rect x="46" y="50" width="28" height="3" rx="1.5" fill="#fff" opacity="0.6"/>
+  <rect x="46" y="58" width="20" height="3" rx="1.5" fill="#fff" opacity="0.4"/>
+  <circle cx="100" cy="44" r="18" fill="url(#card)"/>
+  <line x1="100" y1="35" x2="100" y2="53" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <line x1="91" y1="44" x2="109" y2="44" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <line x1="80" y1="44" x2="84" y2="44" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round"/>
+  <line x1="86" y1="44" x2="88" y2="44" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="85" cy="36" r="2" fill="#C4B5FD" opacity="0.4"/>
+  <circle cx="90" cy="78" r="2.5" fill="#C4B5FD" opacity="0.3"/>
+  <circle cx="108" cy="68" r="1.5" fill="#C4B5FD" opacity="0.25"/>
+</svg>

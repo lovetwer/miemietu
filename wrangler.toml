@@ -1,0 +1,15 @@
+name = "miemietu"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "miemietu-db"
+database_id = "c64c4ed7-900b-4dce-9ec2-c96cc62fc92f"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "miemietu"
+
+[vars]
+IMAGE_DOMAIN = "miemietuimg.800820882.xyz"

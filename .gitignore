@@ -1,0 +1,75 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vite
+*.timestamp-*.mjs
+.trae
+.workbuddy
+
+# Wrangler
+.wrangler
+.dev.vars
+
+# Flutter
+miemietu_flutter/.dart_tool/
+miemietu_flutter/.packages
+miemietu_flutter/build/
+miemietu_flutter/.pub-cache/
+miemietu_flutter/.flutter-plugins
+miemietu_flutter/.flutter-plugins-dependencies
+miemietu_flutter/android/.gradle/
+miemietu_flutter/android/app/build/
+miemietu_flutter/android/build/
+miemietu_flutter/android/local.properties
+miemietu_flutter/ios/Pods/
+miemietu_flutter/ios/.symlinks/
+miemietu_flutter/ios/Flutter/ephemeral/
+miemietu_flutter/.metadata
+miemietu_flutter/overrides/
+miemietu_flutter/.idea/
+miemietu_flutter/flutter_*.log
+miemietu_flutter/pubspec.lock
+
+# Gradle / JNI
+.gradle_home/
+.jni_cxx/
+.pub-cache/
+
+# APK and build artifacts
+*.apk
+*.aab
+*.ipa
+app-release.apk
+
+# Debug / temp files
+flutter_err.txt
+flutter_out.txt
+flutter_output.txt
+devices_output.txt
+check-db.js
+dist-test.mjs
+install_sdk.ps1
+accept_licenses.bat
+start-dev.bat
+start-dev.ps1
